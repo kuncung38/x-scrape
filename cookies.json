@@ -1,0 +1,6 @@
+[
+  "auth_token=7c25081be3a89c7b5588462690762a077a25c79c; Domain=.x.com; Path=/; Secure; HttpOnly",
+  "ct0=c8ad0a7b780b98dcd98ea013d85a95951defcea870a9c3091273b6ec6652ad987acbcaca387c89f818a1061335311c7da353555a5a166a2af13f1a61541922825e5284480ee5762c7c41294e97a93dec; Domain=.x.com; Path=/; Secure",
+  "kdt=RZTgUjzdYfavjOn8Yf0bGUwSLqRrkRJqOJ2JbM3f; Domain=.x.com; Path=/; Secure; HttpOnly",
+  "twid=u%3D2021252927768367105; Domain=.x.com; Path=/; Secure"
+]
